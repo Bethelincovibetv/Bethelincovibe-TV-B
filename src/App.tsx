@@ -194,8 +194,8 @@ const App = () => (
           <FeatureFlagsProvider>
           <FeatureAwareServices />
           <Routes>
+            <Route path="/" element={<Index />} />
             <Route element={<PublicLayout />}>
-              <Route path="/" element={<Index />} />
               <Route path="/blog" element={<FeatureGate feature="blog"><Blog /></FeatureGate>} />
               <Route path="/blog/category/:categorySlug" element={<FeatureGate feature="blog"><Blog /></FeatureGate>} />
               <Route path="/blog/:slug" element={<FeatureGate feature="blog"><BlogPost /></FeatureGate>} />
